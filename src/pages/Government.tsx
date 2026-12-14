@@ -2,7 +2,8 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Anchor, ArrowRight, ArrowUpRight, Landmark, Plane, Scale, Search, Shield, ShieldCheck, Users } from "lucide-react";
-import { AGENCIES, COURTS, DEFENCE_PHOTO_CREDITS, DEFENCE_STATS, PRESIDENT_PHOTO_CREDIT, EXECUTIVE_OFFICES, LEADERS, PAST_LEADERS, SECURITY_AGENCIES, SECURITY_PILLARS, SERVICES_OF_ARMED_FORCES, img } from "../data/site";
+import { AGENCIES, COURTS, DEFENCE_PHOTO_CREDITS, DEFENCE_STATS, PRESIDENT_PHOTO_CREDIT, EXECUTIVE_OFFICES, LEADERS, SECURITY_AGENCIES, SECURITY_PILLARS, SERVICES_OF_ARMED_FORCES, img } from "../data/site";
+import { PastLeaders } from "../components/PastLeaders";
 import { ArrowLink, Chips, Counter, Eyebrow, ExternalCard, PageHero, Reveal, SectionHead, StaggerList, rise } from "../components/ui";
 
 const govCrumb = { label: "Government", to: "/government" };
@@ -89,8 +90,6 @@ export function GovernmentOverview() {
 /* ================================================================== */
 
 export function Executive() {
-  const [showAll, setShowAll] = useState(false);
-  const past = showAll ? PAST_LEADERS : PAST_LEADERS.slice(-6);
   return (
     <>
       <PageHero
@@ -168,20 +167,7 @@ export function Executive() {
       <section className="ng-section">
         <div className="ng-container">
           <SectionHead eyebrow="Since 1960" title="Past leaders of Nigeria" />
-          <motion.ol layout className="ng-past">
-            <AnimatePresence initial={false}>
-              {past.map((p) => (
-                <motion.li key={p.name + p.years} layout initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="ng-past__item">
-                  <span className="ng-past__years">{p.years}</span>
-                  <span className="ng-past__name">{p.name}</span>
-                  <span className="ng-past__role">{p.role}</span>
-                </motion.li>
-              ))}
-            </AnimatePresence>
-          </motion.ol>
-          <button type="button" className="ng-text-btn" onClick={() => setShowAll((v) => !v)} aria-expanded={showAll}>
-            {showAll ? "Show fewer" : `Show all ${PAST_LEADERS.length} leaders since independence`}
-          </button>
+          <PastLeaders />
         </div>
       </section>
     </>

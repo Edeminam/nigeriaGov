@@ -122,26 +122,6 @@ export const EXECUTIVE_OFFICES = [
   { title: "State executives", body: "Each of the 36 states has a Governor, Deputy Governor and State Executive Council. Governors serve up to two four-year terms." },
 ];
 
-export const PAST_LEADERS = [
-  { name: "Sir Abubakar Tafawa Balewa", years: "1960–1966", role: "Prime Minister" },
-  { name: "Dr Nnamdi Azikiwe", years: "1963–1966", role: "President" },
-  { name: "Maj. Gen. Johnson Aguiyi-Ironsi", years: "1966", role: "Head of State" },
-  { name: "Gen. Yakubu Gowon", years: "1966–1975", role: "Head of State" },
-  { name: "Gen. Murtala Mohammed", years: "1975–1976", role: "Head of State" },
-  { name: "Gen. Olusegun Obasanjo", years: "1976–1979", role: "Head of State" },
-  { name: "Alhaji Shehu Shagari", years: "1979–1983", role: "President" },
-  { name: "Maj. Gen. Muhammadu Buhari", years: "1983–1985", role: "Head of State" },
-  { name: "Gen. Ibrahim Babangida", years: "1985–1993", role: "President" },
-  { name: "Chief Ernest Shonekan", years: "1993", role: "Head of Interim Government" },
-  { name: "Gen. Sani Abacha", years: "1993–1998", role: "Head of State" },
-  { name: "Gen. Abdulsalami Abubakar", years: "1998–1999", role: "Head of State" },
-  { name: "Chief Olusegun Obasanjo", years: "1999–2007", role: "President" },
-  { name: "Umaru Musa Yar'Adua", years: "2007–2010", role: "President" },
-  { name: "Dr Goodluck Ebele Jonathan", years: "2010–2015", role: "President" },
-  { name: "Muhammadu Buhari", years: "2015–2023", role: "President" },
-  { name: "Bola Ahmed Tinubu", years: "2023–present", role: "President" },
-];
-
 export const COURTS = [
   { name: "Supreme Court of Nigeria", body: "The final court of appeal, sitting in Abuja since 1960. The Chief Justice of Nigeria and up to 21 Justices.", href: "https://supremecourt.gov.ng/" },
   { name: "Court of Appeal", body: "Hears appeals from the High Courts and has original jurisdiction over presidential election petitions.", href: "https://courtofappeal.gov.ng/" },
