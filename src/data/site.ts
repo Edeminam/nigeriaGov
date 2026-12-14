@@ -195,11 +195,12 @@ export const REGION_BLURB: Record<Region, string> = {
 /* Tourism                                                             */
 /* ------------------------------------------------------------------ */
 
-export type Destination = { name: string; state: string; kind: "Nature" | "Heritage" | "City" | "Adventure"; image: string; body: string };
+export type Destination = { name: string; state: string; kind: "Nature" | "Heritage" | "City" | "Adventure"; image: string; body: string; credit?: { text: string; href: string } };
 
 export const DESTINATIONS: Destination[] = [
   { name: "Zuma Rock", state: "Niger", kind: "Nature", image: img("zuma-rock.jpg"), body: "A 725-metre monolith rising beside the Abuja–Kaduna road. The gateway to the capital, featured on the ₦100 note." },
   { name: "Obudu Mountain Resort", state: "Cross River", kind: "Adventure", image: img("obudu-mountain-resort.jpg"), body: "A temperate escape on the Oshie Ridge, 1,576 m up, with a cable car, canopy walks and cool mountain air." },
+  { name: "Iyake Suspended Lake", state: "Oyo", kind: "Nature", image: img("iyake-lake.jpg"), body: "Africa's only suspended lake, cupped in the granite summit of Oke Ado hill in Ado-Awaye. Climb for its legends and wide views over the Oyo savannah.", credit: { text: "Iyake Lake, Ado-Awaye. Photo: MuaMee, CC BY-SA 4.0", href: "https://commons.wikimedia.org/wiki/File:Ado-Awaye_suspended_lake.jpg" } },
   { name: "Yankari National Park", state: "Bauchi", kind: "Nature", image: img("yankari-national-park.jpg"), body: "Elephants, hippos and the crystal-clear Wikki Warm Spring in West Africa's best-loved wildlife reserve." },
   { name: "Osun-Osogbo Sacred Grove", state: "Osun", kind: "Heritage", image: img("osun-osogbo-sacred-grove.jpg"), body: "A UNESCO World Heritage Site: dense forest, shrines and sculpture along the Osun River." },
   { name: "Agbokim Waterfalls", state: "Cross River", kind: "Nature", image: img("agbokim-waterfalls.jpg"), body: "Seven streams tumbling down a cliff ringed by tropical rainforest, near the Cameroon border." },

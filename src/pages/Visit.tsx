@@ -55,6 +55,11 @@ export default function Visit() {
                     <img src={d.image} alt={`${d.name}, ${d.state}`} loading="lazy" />
                     <span className="ng-dest__shade" aria-hidden />
                     <span className="ng-dest__tag">{d.kind}</span>
+                    {d.credit && (
+                      <a className="ng-dest__credit" href={d.credit.href} target="_blank" rel="noreferrer" title={d.credit.text}>
+                        Photo credit
+                      </a>
+                    )}
                     <div className="ng-dest__text">
                       <span className="ng-dest__state">{d.state} State</span>
                       <h3 className="ng-dest__name">{d.name}</h3>

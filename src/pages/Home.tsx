@@ -145,17 +145,18 @@ export default function Home() {
         </div>
         <Reveal>
           <AutoRail
-            items={DESTINATIONS.slice(0, 8)}
+            items={DESTINATIONS}
             getKey={(d) => d.name}
             label="Featured destinations"
             render={(d, duplicate) => (
-              <Link to="/visit#destinations" className="ng-dest" tabIndex={duplicate ? -1 : undefined}>
+              <Link to="/visit#destinations" className="ng-dest ng-dest--card" tabIndex={duplicate ? -1 : undefined}>
                 <img src={d.image} alt="" loading={duplicate ? "lazy" : "eager"} />
                 <span className="ng-dest__shade" aria-hidden />
                 <span className="ng-dest__tag">{d.kind}</span>
                 <span className="ng-dest__text">
                   <span className="ng-dest__state">{d.state}</span>
                   <span className="ng-dest__name">{d.name}</span>
+                  <span className="ng-dest__body">{d.body}</span>
                 </span>
               </Link>
             )}
